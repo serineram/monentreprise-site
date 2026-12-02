@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil</title>
+
+  <!-- Bootstrap 4.5.2 (CSS) -->
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Nos styles personnalisés (après Bootstrap pour pouvoir le surcharger) -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Barre de navigation -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <a class="navbar-brand" href="index.html">MonEntreprise</a>
+
+    <!-- Bouton "burger" pour les petits écrans -->
+    <button class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#menu" aria-controls="menu" aria-expanded="false"
+            aria-label="Afficher le menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item active"><a class="nav-link" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Contenu principal -->
+  <div class="container mt-5">
+    <h1 class="text-center">Bienvenue chez MonEntreprise</h1>
+    <p class="text-center">Nous offrons des services de qualité dans le domaine des TIC.</p>
+    <div class="text-center">
+      <a href="about.html" class="btn btn-primary">En savoir plus</a>
+    </div>
+  </div>
+
+  <!-- Scripts Bootstrap (nécessaires au menu burger) -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
